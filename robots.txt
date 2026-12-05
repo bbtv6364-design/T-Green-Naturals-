@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bbtv6364-design.github.io/T-Green-Naturals-/sitemap.xml
